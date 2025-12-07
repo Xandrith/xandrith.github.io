@@ -1,0 +1,20 @@
+:root {
+    --amarillo-pastel: #fff9c4;
+    --gris-oscuro: #333333;
+}
+
+body {
+    background-color: var(--amarillo-pastel);
+    color: var(--gris-oscuro);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* ocupa toda la pantalla */
+    margin: 0;
+}
+
+h1 {
+    font-size: 3em;
+    text-shadow: 2px 2px var(--gris-oscuro);
+}
